@@ -8,10 +8,13 @@
     "build": "vite build",
     "preview": "vite preview",
     "compile-sass": "sass --no-source-map src/sass/main.scss output.css",
-    "watch-sass": "sass --watch --no-source-map src/sass/main.scss output.css"
+    "watch-sass": "sass --watch --no-source-map src/sass/main.scss output.css",
+    "start": "node server.js"
   },
   "devDependencies": {
+    "jest": "^30.2.0",
     "sass": "^1.97.0",
+    "supertest": "^7.2.2",
     "vite": "^7.2.4",
     "vite-plugin-full-reload": "^1.2.0"
   },
@@ -21,6 +24,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.2.1"
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "marked": "^17.0.1",
+    "node-fetch": "^3.3.2"
   }
 }
