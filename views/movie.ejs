@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title><%= movie.title %></title>
+  <link rel="stylesheet" href="/output.css">
+</head>
+<body>
+
+<%- include("partials/header") %>
+
+<div class="movies-wrapper">
+  <div class="movie__page__movies">
+
+    <article class="movie-card">
+      <% if (movie.image) { %>
+        <img src="<%= movie.image %>" alt="<%= movie.title %>">
+      <% } %>
+
+      <h2 class="movie-card-title"><%= movie.title %></h2>
+
+      <div class="movie-card-description">
+        <%- movie.description %>
+      </div>
+
+    </article>
+
+  </div>
+</div>
+
+<%- include("partials/footer") %>
+
+<script type="module" src="/js/main.js"></script>
+
+</body>
+</html>
