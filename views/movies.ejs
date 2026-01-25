@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Alla filmer</title>
+  <link rel="stylesheet" href="/output.css">
+</head>
+<body>
+
+<%- include("partials/header") %>
+
+<h1 class="logo-type">Alla filmer</h1>
+
+<section class="movies-wrapper">
+  <div class="movie__page__movies">
+    <% if (movies && movies.length > 0) { %>
+      <% movies.forEach(movie => { %>
+        <article class="movie-poster">
+          <% if (movie.image) { %>
+            <img src="<%= movie.image %>" alt="<%= movie.title %>">
+          <% } %>
+          <div class="movie-info">
+            <h2>
+              <a href="/movies/<%= movie.id %>"><%= movie.title %></a>
+            </h2>
+          </div>
+        </article>
+      <% }) %>
+    <% } else { %>
+      <p>Inga filmer hittades</p>
+    <% } %>
+  </div>
+</section>
+
+<%- include("partials/footer") %>
+
+<script type="module" src="/js/main.js"></script>
+
+</body>
+</html>
+
+
+
