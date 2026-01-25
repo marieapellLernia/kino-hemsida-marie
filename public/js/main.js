@@ -1,14 +1,16 @@
-import "./sass/main.scss";
+
+
+/*import "./sass/main.scss";
 import {
   store,
   fetchNowPlaying,
   fetchToplist,
   fetchKidsMovies,
   fetchClassics,
-} from "./API/moviesApi";
-import { createPoster } from "./Features/createPoster";
-import { initGenres, getGenreNames } from "./API/genreID";
-import { bindBackdrops, initCarousel } from "./Features/carousel";
+} from "../../src/API/moviesApi";
+import { createPoster } from "../../src/Features/createPoster";
+import { initGenres, getGenreNames } from "../../src/API/genreID";
+import { bindBackdrops, initCarousel } from "../../src/Features/carousel";
 
 // 1. Hämta all data först (Genrer och Filmer)
 await initGenres();
@@ -94,6 +96,7 @@ console.log(store.allMovies);
 store.allMovies.forEach((movie) => {
   createPoster(movie, topListContainer);
 });
+*/
 
 const menuToggle = document.getElementById('menuToggle');
 const navMenu = document.querySelector('.nav-menu');
